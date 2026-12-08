@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+runs/
+online_shoppers*.csv
+data/
+/vysledky/
+/DOKUMENTACIA.md
